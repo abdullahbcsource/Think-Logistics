@@ -1,0 +1,15 @@
+# Files
+.vscode/rad.json
+*.app
+*.json
+*.exe
+.altestrunner/
+*.g.xlf
+*.bkp
+*.dtmp
+.snapshots/
+*.zip
+
+# Exceptions
+!app.json
+!*/.vscode/launch.json
